@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-11-27",
-  "summary": "A stronger rain and wind event is forecast for December 1-2; prepare November 30 and recheck timing. Current watering remains moisture-based; repair coverage and fertilizer completion are unconfirmed.",
+  "lastChecked": "2026-11-29",
+  "summary": "Prepare for the approaching rain and wind. Defer any unapplied fertilizer until after the storm and a soil check; actual moisture determines watering skips.",
   "cards": [
     {
       "id": "lawn",
@@ -57,8 +57,8 @@
   "tasks": [
     {
       "title": "First rye fertilizer",
-      "instruction": "Apply plain Scotts Turf Builder Starter Food for New Grass 24-25-4 once: weigh 1.54 lb total for the whole lawn. Listed Scotts drop setting 6; follow actual bag/model directions. Apply when ground is firm and not saturated; sweep granules off paving and gently water after application without runoff. No heavy rain is forecast. This starter can be used with newly sown repair seed, so do not wait for every repair to sprout or give repairs an extra dose later. Application remains unconfirmed.",
-      "when": "Due now - first rye feeding"
+      "instruction": "If first feeding has not been applied, hold through the approaching storm. Reassess after rain passes and soil is firm, not saturated, with no heavy rain imminent. Planned single application remains plain Scotts Starter 24-25-4, 1.54 lb total, listed drop setting 6 subject to actual bag/model. Do not repeat if already applied. Sweep granules off paving and gently water without runoff.",
+      "when": "December 3 - post-storm feeding review"
     },
     {
       "title": "Repair seedling establishment",
@@ -77,8 +77,8 @@
     },
     {
       "title": "Rain forecast review",
-      "instruction": "Recheck hourly rain intensity and timing before the approaching storm. Clear surface drains and secure loose items before gusty winds. Do not add more seed before reviewing repair coverage and storm timing. Avoid fertilizer if heavy rain is imminent. Skip lawn/drip runs when actual rain or soil moisture supplies water; do not skip now just because rain is forecast. Afterward inspect repaired areas for runoff or displaced seed before considering localized repair.",
-      "when": "November 30 - prepare for December 1-2 storm"
+      "instruction": "Clear surface drains and secure loose items before gusty winds. Recheck hourly rain intensity and timing: thunderstorms may cause short runoff-producing bursts; totals alone do not establish intensity. Hold unapplied fertilizer and further spot seed until after storm and coverage review. Skip lawn/drip runs when actual rain or soil moisture supplies water; no pre-storm soaking. Afterward inspect ponding, drainage and displaced seed without raking through seedlings.",
+      "when": "November 30 - prepare before December 1-2 storm"
     }
   ]
 }
