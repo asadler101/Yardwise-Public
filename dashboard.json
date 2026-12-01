@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-11-30",
-  "summary": "Prepare for the approaching rain and wind. Defer any unapplied fertilizer until after the storm and a soil check; actual moisture determines watering skips.",
+  "lastChecked": "2026-12-01",
+  "summary": "Prepare today before afternoon winds: tonight storms may be severe. Hold fertilizer and further seed; skip watering during rain or while soil remains wet.",
   "cards": [
     {
       "id": "lawn",
@@ -77,8 +77,8 @@
     },
     {
       "title": "Rain forecast review",
-      "instruction": "Clear surface drains and secure loose items before gusty winds. Recheck hourly rain intensity and timing: thunderstorms may cause short runoff-producing bursts; totals alone do not establish intensity. Hold unapplied fertilizer and further spot seed until after storm and coverage review. Skip lawn/drip runs when actual rain or soil moisture supplies water; no pre-storm soaking. Afterward inspect ponding, drainage and displaced seed without raking through seedlings.",
-      "when": "November 30 - prepare before December 1-2 storm"
+      "instruction": "Secure loose yard items and clear surface drains before afternoon winds. Tonight thunderstorms may be severe; stay indoors during lightning or strong gusts. Avoid sprinkler runs in strong wind. Hold unapplied fertilizer and further seed. Skip lawn and drip irrigation during rain and while soil is wet; resume only after checking moisture. Forecast totals do not measure home rain or peak hourly intensity. After storms pass, inspect drainage and displaced seed without raking through seedlings.",
+      "when": "Today before afternoon winds - storm care tonight and Wednesday"
     }
   ]
 }
