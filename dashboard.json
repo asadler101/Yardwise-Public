@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-02",
-  "summary": "Showers and thunderstorms remain possible today. Skip watering during rain or while soil is wet; fertilizer and post-storm soil review remain scheduled for December 3.",
+  "lastChecked": "2026-12-03",
+  "summary": "Post-storm soil check due today before restarting watering or feeding. Prepare frost cloth for tender new succulents before the weekend frost risk.",
   "cards": [
     {
       "id": "lawn",
@@ -57,8 +57,8 @@
   "tasks": [
     {
       "title": "First rye fertilizer",
-      "instruction": "If first feeding has not been applied, hold through the approaching storm. Reassess after rain passes and soil is firm, not saturated, with no heavy rain imminent. Planned single application remains plain Scotts Starter 24-25-4, 1.54 lb total, listed drop setting 6 subject to actual bag/model. Do not repeat if already applied. Sweep granules off paving and gently water without runoff.",
-      "when": "December 3 - post-storm feeding review"
+      "instruction": "Heavy rain is no longer forecast imminently. If the first feeding has not been applied and soil is firm, not saturated, apply plain Scotts Starter 24-25-4 once: 1.54 lb total, listed drop setting 6 subject to actual bag/model. If soggy, defer until drained; never repeat an unreported earlier feeding. Sweep granules off paving and gently water without runoff.",
+      "when": "Now - feed only if firm soil and no earlier application"
     },
     {
       "title": "Repair seedling establishment",
@@ -77,8 +77,13 @@
     },
     {
       "title": "Rain forecast review",
-      "instruction": "Skip lawn and drip irrigation during rain and while soil remains wet; check actual moisture before restarting. Avoid sprinklers in strong wind and stay indoors during lightning. Hold unapplied fertilizer and further seed. Once storms pass, inspect ponding, drainage and displaced seed without raking through seedlings. Forecast rainfall does not establish home totals or peak hourly intensity. Recheck Friday showers before feeding.",
-      "when": "Today - rain care; December 3 drainage review"
+      "instruction": "Report whether lawn soil is firm/moist, soggy or holding standing water, and whether runoff displaced seed. Skip lawn/drip runs while soil remains wet. Inspect front root balls separately: hopseed needs moisture as it begins drying; cacti and Moroccan mound must dry between watering. Do not assume the storm supplied a particular amount at home or automatically restart four daily lawn runs.",
+      "when": "Due today - post-storm soil and drainage check"
+    },
+    {
+      "title": "Weekend frost preparation",
+      "instruction": "Have breathable frost cloth ready for newly planted totem cactus and Moroccan mound if frost remains forecast. Support cloth so it reaches the ground without crushing plants; do not use plastic directly on plants. Follow fabric directions and uncover/ventilate as temperatures warm. Avoid traffic or mowing on frosted grass. Do not add water to already wet succulent soil for frost protection.",
+      "when": "December 5 - recheck before Saturday sunset"
     }
   ]
 }
