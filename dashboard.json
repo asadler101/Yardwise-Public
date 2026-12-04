@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "lastChecked": "2026-12-04",
-  "summary": "Post-storm soil and fertilizer status remain unconfirmed. Keep frost cloth ready for weekend frost risk; cover-plan review remains December 5.",
+  "summary": "Lawn sprinklers are off following reported rain. Keep them off while soil stays wet; check moisture and coverage before choosing a restart schedule.",
   "cards": [
     {
       "id": "lawn",
       "name": "New rye lawn",
-      "status": "Repair emergence unconfirmed · inspect moisture",
-      "action": "Check repaired-patch moisture before watering. Skip any run while soil remains moist from rain or irrigation; resume gently as the seedbed begins drying. Protect repair seedlings from traffic and mowing.",
-      "amount": "Current reported setting: 3 minutes per run. This is not a calibrated watering depth; check that all repaired areas actually get wet and remain moist until the next run.",
-      "frequency": "Reported setting: four 3-minute runs daily. Check repaired-patch moisture before each run and skip wet runs. Resume gentle watering as patches begin drying; transition away from frequent pulses after repair seedlings establish.",
+      "status": "Sprinklers off - rain pause",
+      "action": "Keep lawn sprinklers off while the soil remains wet. Check repaired patches and established grass separately before restarting; do not automatically restore the former germination program.",
+      "amount": "No sprinkler watering while soil is wet. Rotator output is unmeasured; restart amounts need a soil and coverage check.",
+      "frequency": "Currently off. Check moisture daily during the rain pause; resume only as needed after reviewing coverage and rooting.",
       "nextCheck": "Coverage review due now: provide a daylight close-up of a repaired patch and check whether the seedbed is moist, dry or soggy before the next watering. Do not add more seed or reduce watering across the whole lawn without reviewing coverage.",
-      "why": "The latest personal inspection found no sprouts; an earlier secondhand report was tentative. Short rotator runs have not been calibrated against seedbed moisture."
+      "why": "Recent rain and sprinklers being off are confirmed. Soil saturation, drainage and repair establishment still need observation."
     },
     {
       "id": "hopseed",
