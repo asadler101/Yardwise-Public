@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-03",
-  "summary": "Post-storm soil check due today before restarting watering or feeding. Prepare frost cloth for tender new succulents before the weekend frost risk.",
+  "lastChecked": "2026-12-04",
+  "summary": "Post-storm soil and fertilizer status remain unconfirmed. Keep frost cloth ready for weekend frost risk; cover-plan review remains December 5.",
   "cards": [
     {
       "id": "lawn",
@@ -78,11 +78,11 @@
     {
       "title": "Rain forecast review",
       "instruction": "Report whether lawn soil is firm/moist, soggy or holding standing water, and whether runoff displaced seed. Skip lawn/drip runs while soil remains wet. Inspect front root balls separately: hopseed needs moisture as it begins drying; cacti and Moroccan mound must dry between watering. Do not assume the storm supplied a particular amount at home or automatically restart four daily lawn runs.",
-      "when": "Due today - post-storm soil and drainage check"
+      "when": "Pending - post-storm soil and drainage observation"
     },
     {
       "title": "Weekend frost preparation",
-      "instruction": "Have breathable frost cloth ready for newly planted totem cactus and Moroccan mound if frost remains forecast. Support cloth so it reaches the ground without crushing plants; do not use plastic directly on plants. Follow fabric directions and uncover/ventilate as temperatures warm. Avoid traffic or mowing on frosted grass. Do not add water to already wet succulent soil for frost protection.",
+      "instruction": "Have breathable frost cloth ready for newly planted totem cactus and Moroccan mound. Recheck before Saturday sunset; patchy frost is forecast Sunday and Monday mornings, with further cold nights possible. Support cloth to the ground without crushing plants; do not use plastic directly on plants. Follow fabric directions and uncover/ventilate as temperatures warm. Avoid traffic or mowing on frosted grass. Do not add water to already wet succulent soil for frost protection.",
       "when": "December 5 - recheck before Saturday sunset"
     }
   ]
