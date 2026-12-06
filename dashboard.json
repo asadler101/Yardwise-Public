@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-05",
-  "summary": "Sprinklers remain off after reported rain. Tonight is clear and cold; precautionary frost cloth for tender new succulents is recommended, with no freeze currently forecast.",
+  "lastChecked": "2026-12-06",
+  "summary": "Sprinklers remain off after reported rain; moisture determines restart. Existing precautionary cold protection remains appropriate during clear, cool nights.",
   "cards": [
     {
       "id": "lawn",
@@ -82,8 +82,8 @@
     },
     {
       "title": "Weekend frost preparation",
-      "instruction": "Tonight is forecast clear and calm near 37 F, with no explicit frost or freeze forecast. As a precaution for new totem cactus and Moroccan mound, cover before sunset with supported breathable frost cloth reaching the ground; do not use plastic directly on plants. Follow fabric directions and uncover or ventilate as temperatures warm. Reassess later nights rather than assuming a freeze. Keep sprinklers off while soil stays wet; do not add water to wet succulent soil for cold protection. Avoid traffic/mowing if lawn frost is observed.",
-      "when": "Tonight before sunset - precautionary protection"
+      "instruction": "Patchy frost is forecast this morning, not confirmed at home. Avoid traffic or mowing if grass is frosted. If covers were used, uncover or ventilate as temperatures warm, following fabric directions. Clear nights near 37-41 F continue; use precautionary supported frost cloth for tender new totem cactus and Moroccan mound in exposed cold spots, reaching ground without crushing plants. No plastic directly on plants. Do not water already wet succulent soil for frost protection; actual home temperatures and conditions determine need.",
+      "when": "Cold mornings and evenings - reassess protection as needed"
     }
   ]
 }
