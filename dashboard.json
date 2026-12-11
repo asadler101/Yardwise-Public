@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-11",
   "summary": "Check current soil moisture before extending the rain pause. Dry weather continues; colder Sunday night warrants a protection review.",
   "cards": [
     {
