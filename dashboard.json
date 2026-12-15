@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-15",
   "summary": "Dry weather continues with cool nights. Check actual soil moisture before extending the sprinkler pause; ventilate or remove any frost covers as temperatures warm.",
   "cards": [
     {
@@ -82,7 +82,7 @@
     },
     {
       "title": "Weekend frost preparation",
-      "instruction": "If covers were used, uncover or ventilate after morning temperatures warm, following fabric directions; do not leave heavy blankets on all day. Upcoming nights are forecast37-42 F, with no freeze currently forecast. Use supported breathable frost cloth reaching ground for exposed tender totem cactus and Moroccan mound when local frost risk warrants. Avoid traffic/mowing on observed frost. No plastic directly on plants or extra water into damp succulent soil. Cover use and actual frost remain unconfirmed.",
+      "instruction": "If covers were used, uncover or ventilate after morning temperatures warm, following fabric directions; do not leave heavy blankets on all day. Upcoming nights are forecast36-43 F, with no freeze currently forecast. Use supported breathable frost cloth reaching ground for exposed tender totem cactus and Moroccan mound when local frost risk warrants. Avoid traffic/mowing on observed frost. No plastic directly on plants or extra water into damp succulent soil. Cover use and actual frost remain unconfirmed.",
       "when": "Cold evenings and mornings - protection as needed"
     }
   ]
