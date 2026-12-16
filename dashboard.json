@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-16",
   "summary": "Dry weather continues with cool nights. Check actual soil moisture before extending the sprinkler pause; ventilate or remove any frost covers as temperatures warm.",
   "cards": [
     {
@@ -82,8 +82,13 @@
     },
     {
       "title": "Weekend frost preparation",
-      "instruction": "If covers were used, uncover or ventilate after morning temperatures warm, following fabric directions; do not leave heavy blankets on all day. Upcoming nights are forecast36-43 F, with no freeze currently forecast. Use supported breathable frost cloth reaching ground for exposed tender totem cactus and Moroccan mound when local frost risk warrants. Avoid traffic/mowing on observed frost. No plastic directly on plants or extra water into damp succulent soil. Cover use and actual frost remain unconfirmed.",
+      "instruction": "If covers were used, uncover or ventilate after morning temperatures warm, following fabric directions; do not leave heavy blankets on all day. Upcoming nights are forecast38-44 F, with no freeze currently forecast. Use supported breathable frost cloth reaching ground for exposed tender totem cactus and Moroccan mound when local frost risk warrants. Avoid traffic/mowing on observed frost. No plastic directly on plants or extra water into damp succulent soil. Cover use and actual frost remain unconfirmed.",
       "when": "Cold evenings and mornings - protection as needed"
+    },
+    {
+      "title": "Holiday freeze review",
+      "instruction": "Verify forecast low, hours below freezing and wind before choosing final protection. Have frost cloth, faucet covers and insulation ready. If freezing is forecast, protect new totem cactus/Moroccan mound and barrel cactus, cover new hopseed where practical, disconnect/drain hoses and protect exposed irrigation plumbing. Disable lawn/drip runs during freezing hours; controller off does not drain plumbing. No27 F forecast or completed preparation is confirmed.",
+      "when": "December 22-23 - verify before December 24"
     }
   ]
 }
