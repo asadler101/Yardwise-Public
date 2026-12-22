@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-21",
-  "summary": "Preparation remains due before the windy cold spell; protection plan stays December22-24 evenings. Current home moisture and completed preparation remain unconfirmed.",
+  "lastChecked": "2026-12-22",
+  "summary": "Protection is due before sunset today: near freezing and windy tonight, followed by colder calmer nights. Secure plant covers and exposed plumbing; prevent irrigation during freezing hours.",
   "cards": [
     {
       "id": "lawn",
@@ -82,13 +82,13 @@
     },
     {
       "title": "Weekend frost preparation",
-      "instruction": "Tonight is forecast near38 F and breezy. The main protection plan is in the holiday freeze task for the following three nights. If covers are used, uncover/ventilate as temperatures warm. Actual home frost and cover use remain unconfirmed.",
+      "instruction": "Follow the holiday freeze task for the current cold spell. If covers are used, uncover/ventilate as temperatures warm and avoid traffic/mowing on observed frost. Actual frost and cover use remain unconfirmed.",
       "when": "Cold evenings and mornings - protection as needed"
     },
     {
       "title": "Holiday freeze review",
-      "instruction": "City forecast currently31 F Tuesday night,28 F Wednesday night and28 F Thursday night into Christmas morning. Actual home low and hours below freezing are uncertain; continue checking hourly forecasts for duration as the event approaches. Have rated frost cloth/supports and plumbing insulation ready before Monday winds. Protect new totem cactus, Moroccan mound and barrel cactus; cover new hopseed where practical. Secure cloth to ground and ventilate after warming. Disconnect/drain hoses/timers and insulate exposed faucets/pipes/backflow without blocking relief openings. Disable lawn/drip runs during freezing hours; controller off does not drain pipes. For prolonged/repeated freezing, obtain system-specific advice on draining exposed equipment. Maintain protection for each forecast freezing night, uncovering/ventilating after daytime warming. No completed preparation assumed.",
-      "when": "Prepare December 21; protect December 22-24 evenings"
+      "instruction": "City forecast32 F tonight with gusts30 mph,27 F Wednesday night and28 F Thursday night; Friday night near32 F. Secure supported breathable frost cloth to ground for new totem cactus, Moroccan mound and barrel cactus; cover new hopseed where practical. Check anchoring against wind and ventilate/uncover after daytime warming. Disconnect/drain hoses/timers; insulate exposed faucets/pipes/backflow without blocking relief openings. Prevent lawn/drip runs during freezing hours; controller off does not drain plumbing. Actual home temperature and duration remain uncertain. Do not soak succulents or use sprinklers for frost protection. No completed preparation assumed.",
+      "when": "Before sunset today; repeat December23-24; reassess December25"
     }
   ]
 }
