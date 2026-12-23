@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-22",
-  "summary": "Protection is due before sunset today: near freezing and windy tonight, followed by colder calmer nights. Secure plant covers and exposed plumbing; prevent irrigation during freezing hours.",
+  "lastChecked": "2026-12-23",
+  "summary": "Cold-protection plan continues tonight and Christmas Eve; forecast now also supports protection Christmas night. Actual home temperatures and completed preparation remain unconfirmed.",
   "cards": [
     {
       "id": "lawn",
@@ -87,8 +87,8 @@
     },
     {
       "title": "Holiday freeze review",
-      "instruction": "City forecast32 F tonight with gusts30 mph,27 F Wednesday night and28 F Thursday night; Friday night near32 F. Secure supported breathable frost cloth to ground for new totem cactus, Moroccan mound and barrel cactus; cover new hopseed where practical. Check anchoring against wind and ventilate/uncover after daytime warming. Disconnect/drain hoses/timers; insulate exposed faucets/pipes/backflow without blocking relief openings. Prevent lawn/drip runs during freezing hours; controller off does not drain plumbing. Actual home temperature and duration remain uncertain. Do not soak succulents or use sprinklers for frost protection. No completed preparation assumed.",
-      "when": "Before sunset today; repeat December23-24; reassess December25"
+      "instruction": "City forecast27 F tonight,28 F Christmas Eve night and30 F Christmas night. Continue supported breathable frost cloth reaching ground for new totem cactus, Moroccan mound and barrel cactus; cover new hopseed where practical. Ventilate/uncover after daytime warming and replace before sunset. Maintain exposed-plumbing insulation and disconnected/drained hoses/timers. Prevent lawn/drip runs during freezing hours; controller off does not drain plumbing. Actual home low and freeze duration unconfirmed. Avoid frosted lawn traffic and do not soak succulents for cold protection. No completed preparation inferred.",
+      "when": "Before sunset December23-25; reassess December26"
     }
   ]
 }
