@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-23",
-  "summary": "Cold-protection plan continues tonight and Christmas Eve; forecast now also supports protection Christmas night. Actual home temperatures and completed preparation remain unconfirmed.",
+  "lastChecked": "2026-12-24",
+  "summary": "Existing cold protection continues tonight and Christmas night. No new yard observations confirm freeze damage, completed preparation or current soil moisture.",
   "cards": [
     {
       "id": "lawn",
@@ -87,7 +87,7 @@
     },
     {
       "title": "Holiday freeze review",
-      "instruction": "City forecast27 F tonight,28 F Christmas Eve night and30 F Christmas night. Continue supported breathable frost cloth reaching ground for new totem cactus, Moroccan mound and barrel cactus; cover new hopseed where practical. Ventilate/uncover after daytime warming and replace before sunset. Maintain exposed-plumbing insulation and disconnected/drained hoses/timers. Prevent lawn/drip runs during freezing hours; controller off does not drain plumbing. Actual home low and freeze duration unconfirmed. Avoid frosted lawn traffic and do not soak succulents for cold protection. No completed preparation inferred.",
+      "instruction": "City forecast29 F Christmas Eve night and31 F Christmas night. Continue supported breathable frost cloth reaching ground for new totem cactus, Moroccan mound and barrel cactus; cover new hopseed where practical. Ventilate/uncover after daytime warming and replace before sunset. Maintain exposed-plumbing insulation and disconnected/drained hoses/timers. Prevent lawn/drip runs during freezing hours; controller off does not drain plumbing. Actual home low and freeze duration unconfirmed. Avoid frosted lawn traffic and do not soak succulents for cold protection. No completed preparation inferred.",
       "when": "Before sunset December23-25; reassess December26"
     }
   ]
