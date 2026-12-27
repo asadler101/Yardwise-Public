@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-24",
-  "summary": "Existing cold protection continues tonight and Christmas night. No new yard observations confirm freeze damage, completed preparation or current soil moisture.",
+  "lastChecked": "2026-12-27",
+  "summary": "The forecast no longer calls for freezing nights. Remove routine frost covers if used, inspect plants/plumbing and check current soil moisture; monitor possible New Year rain.",
   "cards": [
     {
       "id": "lawn",
@@ -87,8 +87,13 @@
     },
     {
       "title": "Holiday freeze review",
-      "instruction": "City forecast29 F Christmas Eve night and31 F Christmas night. Continue supported breathable frost cloth reaching ground for new totem cactus, Moroccan mound and barrel cactus; cover new hopseed where practical. Ventilate/uncover after daytime warming and replace before sunset. Maintain exposed-plumbing insulation and disconnected/drained hoses/timers. Prevent lawn/drip runs during freezing hours; controller off does not drain plumbing. Actual home low and freeze duration unconfirmed. Avoid frosted lawn traffic and do not soak succulents for cold protection. No completed preparation inferred.",
-      "when": "Before sunset December23-25; reassess December26"
+      "instruction": "No freeze is forecast in the current outlook. Remove routine overnight plant coverings if used; keep supplies available for future cold. Inspect plants for discoloration/soft tissue and exposed plumbing for leaks after warming; report problems rather than assuming damage. Do not prune suspected frost injury immediately. Check actual soil moisture before watering or extending an old rain pause. No covering, actual freeze or damage is confirmed.",
+      "when": "Now - post-cold inspection"
+    },
+    {
+      "title": "New Year rain review",
+      "instruction": "Recheck rain timing, hourly intensity and gusts before the possible storm. Keep drains clear and secure loose items if forecast holds. Skip irrigation only when actual rain or measured soil moisture supplies water; distant forecast does not establish home rainfall. Avoid fertilizer ahead of heavy rain/runoff.",
+      "when": "December31 - reassess January1 storm"
     }
   ]
 }
