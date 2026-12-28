@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "summary": "The forecast no longer calls for freezing nights. Remove routine frost covers if used, inspect plants/plumbing and check current soil moisture; monitor possible New Year rain.",
   "cards": [
     {
@@ -82,7 +82,7 @@
     },
     {
       "title": "Weekend frost preparation",
-      "instruction": "Follow the holiday freeze task for the current cold spell. If covers are used, uncover/ventilate as temperatures warm and avoid traffic/mowing on observed frost. Actual frost and cover use remain unconfirmed.",
+      "instruction": "No freeze is forecast in the current outlook. Keep protection supplies ready for future cold; routine blanket covering is unnecessary under this city forecast. If covers are used for local conditions, ventilate/remove as temperatures warm. Actual home frost remains unconfirmed.",
       "when": "Cold evenings and mornings - protection as needed"
     },
     {
