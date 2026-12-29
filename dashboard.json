@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-28",
-  "summary": "The forecast no longer calls for freezing nights. Remove routine frost covers if used, inspect plants/plumbing and check current soil moisture; monitor possible New Year rain.",
+  "lastChecked": "2026-12-29",
+  "summary": "New Year rain and wind remain forecast. Defer any unapplied fertilizer until after the storm and soil check; watering still depends on actual moisture.",
   "cards": [
     {
       "id": "lawn",
@@ -57,8 +57,8 @@
   "tasks": [
     {
       "title": "First rye fertilizer",
-      "instruction": "Heavy rain is no longer forecast imminently. If the first feeding has not been applied and soil is firm, not saturated, apply plain Scotts Starter 24-25-4 once: 1.54 lb total, listed drop setting 6 subject to actual bag/model. If soggy, defer until drained; never repeat an unreported earlier feeding. Sweep granules off paving and gently water without runoff.",
-      "when": "Now - feed only if firm soil and no earlier application"
+      "instruction": "If first feeding remains unapplied, defer through the approaching storm; reassess soil firmness, lawn condition and weather afterward. Do not repeat if already applied. Planned one-time plain Scotts Starter24-25-4 amount remains1.54 lb total, listed drop setting6 subject to actual bag/model; no extra feeding for sparse patches. Application and current lawn condition remain unconfirmed.",
+      "when": "January3 - post-storm feeding review"
     },
     {
       "title": "Repair seedling establishment",
