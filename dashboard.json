@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-30",
-  "summary": "New Year rain and wind remain forecast. Defer any unapplied fertilizer until after the storm and soil check; watering still depends on actual moisture.",
+  "lastChecked": "2026-12-31",
+  "summary": "Prepare before tomorrow afternoon winds: gusts up to40 mph and rain are forecast overnight. Hold fertilizer and use actual rain/soil moisture to decide watering skips.",
   "cards": [
     {
       "id": "lawn",
@@ -92,8 +92,8 @@
     },
     {
       "title": "New Year rain review",
-      "instruction": "Recheck rain timing, hourly intensity and gusts before the possible storm. Keep drains clear and secure loose items if forecast holds. Skip irrigation only when actual rain or measured soil moisture supplies water; distant forecast does not establish home rainfall. Avoid fertilizer ahead of heavy rain/runoff.",
-      "when": "December31 - reassess January1 storm"
+      "instruction": "Secure loose yard items and clear drains before afternoon gusts. Overnight gusts up to40 mph, showers and possible thunderstorms/blowing dust are forecast. Hold unapplied fertilizer and further seeding; avoid sprinklers in strong wind. Skip lawn/drip runs during rain or while soil is wet, checking each plant root area separately before restart. Forecast total does not measure home rain or peak hourly intensity; inspect runoff/ponding after storm rather than assuming washout or automatically reseeding.",
+      "when": "Before January1 afternoon winds; inspect January2"
     }
   ]
 }
