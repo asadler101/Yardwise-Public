@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2027-01-01",
-  "summary": "Secure loose items before tonight storm gusts up to45 mph. Hold fertilizer; skip irrigation during rain or while soil is wet, and inspect drainage afterward.",
+  "lastChecked": "2027-01-02",
+  "summary": "Check yard drainage and plants after winds and showers pass. Skip watering wherever soil remains wet; actual home rainfall and damage remain unconfirmed.",
   "cards": [
     {
       "id": "lawn",
@@ -92,8 +92,8 @@
     },
     {
       "title": "New Year rain review",
-      "instruction": "Secure loose yard items and clear drains before afternoon gusts. Overnight gusts up to45 mph, showers and possible thunderstorms/blowing dust are forecast. Hold unapplied fertilizer and further seeding; avoid sprinklers in strong wind. Skip lawn/drip runs during rain or while soil is wet, checking each plant root area separately before restart. Forecast total does not measure home rain or peak hourly intensity; inspect runoff/ponding after storm rather than assuming washout or automatically reseeding.",
-      "when": "Today before winds; inspect January2 after storm"
+      "instruction": "When safe after winds/showers, inspect lawn for standing water, runoff or displaced material and front plants for leaning/broken growth. Report actual conditions; yesterday forecast does not establish rain at home. Skip lawn/drip runs while root areas remain wet. Check hopseed root ball separately; allow cactus/mound soil to dry before more water. Avoid walking or mowing soggy lawn. Do not automatically reseed or restore old irrigation settings. Fertilizer review January3 still requires firm soil and application history.",
+      "when": "Today after weather settles - inspect drainage and plants"
     }
   ]
 }
